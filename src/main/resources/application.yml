@@ -1,0 +1,51 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: music-api
+  datasource:
+    url: jdbc:postgresql://localhost:5432/music_api
+    username: music
+    password: music
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: true
+  flyway:
+    enabled: true
+
+app:
+  cors:
+    allowed-origins: "http://localhost:8080,http://127.0.0.1:8080,https://seu-dominio.com"
+  jwt:
+    secret: "Seplag2026-Token-Secret-Key-For-HS256"
+    access-expiration-minutes: 5
+    refresh-expiration-minutes: 60
+  rate-limit:
+    requests-per-minute: 10
+  minio:
+    url: "http://localhost:9000"
+    access-key: "minioadmin"
+    secret-key: "minioadmin"
+    bucket: "album-covers"
+    presign-expiration-minutes: 30
+  regionais:
+    url: "https://integrador-argus-api.geia.vip/v1/regionais"
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "health,info"
+  endpoint:
+    health:
+      probes:
+        enabled: true
+  health:
+    livenessstate:
+      enabled: true
+    readinessstate:
+      enabled: true
