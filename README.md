@@ -4,7 +4,7 @@ Projeto Spring Boot em MVC com artistas, albuns, autenticacao JWT, MinIO e requi
 
 ## Requisitos
 - Java 17
-- Postgres
+- Postgresql
 - MinIO
 
 ## Configuracao
@@ -13,6 +13,15 @@ Edite `src/main/resources/application.yml` com suas credenciais:
 - `app.jwt.secret`
 - `app.cors.allowed-origins`
 - `app.minio.*`
+#### Criação do Container Minio
+``` 
+sudo docker run -d   
+    -p 9000:9000   
+    -p 9001:9001   
+    --name minio-server   
+    -e "MINIO_ROOT_USER=minioadmin"   
+    -e "MINIO_ROOT_PASSWORD=minioadmin" quay.io/minio/minio server /data --console-address ":9001" 
+```
 
 ## Rodar
 ```bash
