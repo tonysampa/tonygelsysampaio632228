@@ -16,7 +16,7 @@ Neste projeto o(a) candidato(a) deverá implementar uma API REST que disponibili
 >- [x] a) Leia todo o documento antes de iniciar.
 >- [x] b) Java (Spring Boot ou Quarkus).
 #### Requisitos Gerais:
->-[x] a) Segurança: bloquear acesso ao endpoint a partir de domínios fora do domínio do serviço.
+>- [x] a) Segurança: bloquear acesso ao endpoint a partir de domínios fora do domínio do serviço.
 >  - app: \
     cors: \
     allowed-origins: "\*"
@@ -30,11 +30,11 @@ Neste projeto o(a) candidato(a) deverá implementar uma API REST que disponibili
 >- [x] i) Recuperação por links pré-assinados com expiração de 30 minutos.
 >- [x] j) Versionar endpoints.
 >  - Um exemplo \
-     @RestController
-     @RequestMapping("/api/v{n}/albums")
-     @CrossOrigin(origins = "\*", allowedHeaders = "\*")
-     public class AlbumController {
->- [x] k) Flyway Migrations para criar e popular tabelas.
+     @RestController \
+     @RequestMapping("/api/v{n}/albums") \
+     @CrossOrigin(origins = "\*", allowedHeaders = "\*") \
+     public class AlbumController { \ 
+>- [x] k) Flyway Migrations para criar e popular tabelas. 
 >- [x] l) Documentar endpoints com OpenAPI/Swagger.
 ### Requisitos apenas para Sênior:
 >- [x] a) Health Checks e Liveness/Readiness.
