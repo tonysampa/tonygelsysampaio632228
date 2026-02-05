@@ -1,10 +1,10 @@
-# GOVERNO DO ESTADO DE MATO GROSSO
+## GOVERNO DO ESTADO DE MATO GROSSO
 ## Secretaria de Estado de Planejamento e Gestão - SEPLAG
 
 ### Projeto do Seletivo 2026 - Seplag - backend
 
-PROJETO PRÁTICO
-IMPLEMENTAÇÃO BACK END JAVA SÊNIOR
+PROJETO PRÁTICO\
+IMPLEMENTAÇÃO BACK END JAVA SÊNIOR \
 Neste projeto o(a) candidato(a) deverá implementar uma API REST que disponibilize dados sobre artistas e álbuns, conforme os exemplos:
 > - Serj Tankian - “Harakiri”, “Black Blooms”, “The Rough Dog”
 > - Mike Shinoda - “The Rising Tied”, “Post Traumatic”, “Post Traumatic EP”, “Where’d You Go”
@@ -37,9 +37,9 @@ Neste projeto o(a) candidato(a) deverá implementar uma API REST que disponibili
 >-[x] k) Flyway Migrations para criar e popular tabelas.
 >-[x] l) Documentar endpoints com OpenAPI/Swagger.
 ### Requisitos apenas para Sênior:
->-[ ] a) Health Checks e Liveness/Readiness.
+>-[x] a) Health Checks e Liveness/Readiness.
 >-[x] b) Testes unitários.
->-[ ] c) WebSocket para notificar o front a cada novo álbum cadastrado.
+>-[x] c) WebSocket para notificar o front a cada novo álbum cadastrado.
 >-[x] d) Rate limit: até 10 requisições por minuto por usuário.
 >-[x] e) Endpoint de regionais (https://integrador-argus-api.geia.vip/v1/regionais):
 >- i) Importar a lista para tabela interna;
