@@ -17,9 +17,9 @@ Neste projeto o(a) candidato(a) deverá implementar uma API REST que disponibili
 >- [x] b) Java (Spring Boot ou Quarkus).
 #### Requisitos Gerais:
 >- [x] a) Segurança: bloquear acesso ao endpoint a partir de domínios fora do domínio do serviço.
->  - app: \
-    cors: \
-    allowed-origins: "\*"
+>       app: \
+        cors: \
+        allowed-origins: "\*"
 >- [ ] b) Autenticação JWT com expiração a cada 5 minutos e possibilidade de renovação.
 >- [x] c) Implementar POST, PUT, GET.
 >- [x] d) Paginação na consulta dos álbuns.
