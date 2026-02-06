@@ -5,7 +5,7 @@
 
 Candidato: 16572 - TONY GELSY SAMPAIO \
 [!NOTE]
-> Não concluído totalmente
+> Não concluído totalmente, com possibilidade de evolução.
 
 PROJETO PRÁTICO\
 IMPLEMENTAÇÃO BACK END JAVA SÊNIOR \
