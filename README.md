@@ -3,6 +3,10 @@
 
 ### Projeto do Seletivo 2026 - Seplag - backend
 
+Candidato: 16572 - TONY GELSY SAMPAIO \
+[!NOTE]
+> Não concluído totalmente
+
 PROJETO PRÁTICO\
 IMPLEMENTAÇÃO BACK END JAVA SÊNIOR \
 Neste projeto o(a) candidato(a) deverá implementar uma API REST que disponibilize dados sobre artistas e álbuns, conforme os exemplos:
