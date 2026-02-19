@@ -4,7 +4,7 @@
 ### Projeto do Seletivo 2026 - Seplag - backend
 
 Candidato: 16572 - TONY GELSY SAMPAIO \
-[!NOTE]
+> [!NOTE]
 > Não concluído totalmente, com possibilidade de evolução.
 
 PROJETO PRÁTICO\
